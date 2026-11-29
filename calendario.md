@@ -14,5 +14,5 @@ Horarios en hora de Argentina (UTC-3). Minutos corridos de la hora en punto, com
 Ver archivos en `cola/` con su `estado`.
 
 ## Token de LinkedIn
-- Cargado: pendiente.
-- Vence: pendiente (60 días desde que se genera). Aviso 10 días antes.
+- Cargado: 29/11/2026 (network secret del environment linkedin-agente, verificado con `linkedin.py yo`).
+- Vence: ~28/01/2027 (60 días). Aviso el 18/01/2027.
