@@ -1,5 +1,5 @@
 ---
-estado: borrador
+estado: descartado
 fecha: 2026-12-03
 hora: 08:23
 pilar: 2 Turismo B2B por dentro + 3 Newton

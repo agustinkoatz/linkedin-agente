@@ -1,5 +1,5 @@
 ---
-estado: borrador
+estado: descartado
 fecha: 2026-12-01
 hora: 08:23
 pilar: 1 Actualidad con opinión

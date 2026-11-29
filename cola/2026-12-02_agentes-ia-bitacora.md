@@ -1,5 +1,5 @@
 ---
-estado: borrador
+estado: descartado
 fecha: 2026-12-02
 hora: 08:23
 pilar: 4 IA aplicada al trabajo real
