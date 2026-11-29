@@ -22,7 +22,7 @@ Fuera de alcance: bandeja de mensajes, comentar posts ajenos, responder comentar
 ## Cómo se escribe un post
 1. Elegir idea de `temas.md` (pilar + fuente). Una idea por post.
 2. Cargar la skill `agustin-koatz-voz` y leer `voz.md`. Elegir 3 ganchos distintos de `ganchos.json` y quedarse con el mejor.
-3. Redactar: primera línea sola (<140 caracteres), párrafos de 1 a 3 líneas con línea en blanco entre medio, 700 a 1.300 caracteres. Cierre sin pregunta al lector (afirmación, postura o algo que viene). Aplicar "Criterio de Agustín" de voz.md. Máximo 3 hashtags, al final, o ninguno.
+3. Redactar: primera línea sola (<140 caracteres), párrafos de 1 a 3 líneas con línea en blanco entre medio, 700 a 1.300 caracteres. Cierre sin pregunta al lector: afirmación que habla bien de VIETUR/Newton desde afuera. Sin dos puntos ni punto y coma. Aplicar "Criterio de Agustín" de voz.md. Máximo 3 hashtags, al final, o ninguno.
 4. Humanizar: `python3 humanizador/humanizador.py limpiar borrador.txt --informe > limpio.txt`, después `puntuar limpio.txt`. Reescribir a mano lo marcado hasta **PASA** (70+ y ningún chequeo debajo de 55). Si después de 3 vueltas no pasa, mostrarlo igual con el puntaje y el chequeo flojo. En posts de IA a nivel general (pilar 4) la CONCRECIÓN baja es aceptable: no se agregan datos internos para subir el puntaje.
 5. Guardar en `cola/AAAA-MM-DD_tema.md` con la plantilla de `cola/README.md`, `estado: borrador`.
 

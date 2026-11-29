@@ -103,8 +103,14 @@ def oraciones(t):
     return [s.strip() for s in ORACION.findall(t) if len(s.split()) > 2]
 
 
+PUNTUACION_IA = re.compile(r";|(?<!\d):(?!\d)(?!//)")
+
+
 def buscar_lexico(texto, lex):
     hallazgos = []
+    for m in PUNTUACION_IA.finditer(texto):
+        ini = max(0, m.start() - 25)
+        hallazgos.append((texto[ini:m.end()].replace("\n", " ").strip(), "dos puntos o punto y coma: suena a IA (criterio Agustín)"))
     for f in lex["frases"]:
         for m in re.finditer(r"(?i)\b" + f["buscar"], texto):
             hallazgos.append((m.group(0), f["motivo"]))
@@ -147,10 +153,11 @@ def puntuar(texto, lex):
     curvas = sum(texto.count(c) for c in "‘’“”«»")
     apertura = texto.count("¿") + texto.count("¡")
     emo = len(EMOJI.findall(texto))
-    total = inv * 4 + raya * 2 + curvas + apertura * 2 + emo * 2 + texto.count("…")
+    signos = len(PUNTUACION_IA.findall(texto))
+    total = inv * 4 + raya * 2 + curvas + apertura * 2 + emo * 2 + texto.count("…") + signos * 3
     por_mil = total * 1000 / max(len(texto), 1)
     r["HUELLA"] = (escala(por_mil, 0.0, 12.0),
-                   f"{inv} invisibles, {raya} rayas, {curvas} comillas curvas, {apertura} ¿/¡, {emo} emojis")
+                   f"{inv} invisibles, {raya} rayas, {curvas} comillas curvas, {apertura} ¿/¡, {emo} emojis, {signos} dos puntos/punto y coma")
 
     if len(pal) < 25:
         r["VOZ"] = (50.0, "muy corto para juzgar")

@@ -1,5 +1,5 @@
 ---
-estado: borrador
+estado: descartado
 fecha: 2026-12-03
 hora: 11:07
 pilar: 2 Turismo B2B por dentro

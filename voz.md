@@ -24,13 +24,16 @@ Base: la skill `agustin-koatz-voz` (siempre se carga antes de redactar). Acá va
 - Cierra con una consecuencia práctica o su postura. Nunca con una pregunta.
 - Link a la fuente: en el texto si suma, o se aclara en el borrador para que él decida.
 
-## Criterio de Agustín (29/11/2026, sobre los primeros 3 borradores). Manda sobre todo lo anterior.
+## Criterio de Agustín (29/11/2026, sobre los borradores v1 y v2). Manda sobre todo lo anterior.
 1. **Nunca cerrar con una pregunta al lector.** Ni específica ni genérica ("Vos ya recibís...?", "Si mañana tuvieras que..., sabrías...?", "cuánto tardás...?"). Suena a LinkedIn y a IA. El cierre es una afirmación: su postura, una consecuencia o algo que viene ("más adelante cuento...").
 2. **No repetir un dato para dar énfasis.** Nada de "Booking dice que es menos del 1%. / Menos del 1%." Cada dato se dice una vez.
 3. **Sin frases puente de narrador.** Fuera "Lo leí y pensé en...", "Versión corta:", "La respuesta corta:", "Dicho de otro modo", "En criollo", "Te cuento", "Traducido:". Se dice la idea directamente.
 4. **No contar cómo trabaja Agustín ni qué herramientas usa.** Prohibido: minutas de reuniones, Meet, el briefing de noticias, Infobae como fuente de su día, resúmenes de Newton, sus mails, la bitácora, ORQ, nombres de agentes, flujos internos. De IA en VIETUR se habla a nivel general: que la estamos implementando, qué aprendimos en abstracto, generando expectativa e intriga, sin revelar el cómo.
 5. **Desarrollo con sustancia, no explicación de folleto.** Un buen gancho no alcanza: el cuerpo tiene que traer una idea propia o un ángulo que no sea obvio, no definiciones escolares ("en VIETUR no le vendemos al pasajero").
-6. Lo que sí funcionó: noticia concreta con fuente + su lectura en primera persona (borrador de Booking: la noticia y la opinión estaban bien).
+6. **Sin dos puntos ni punto y coma.** Nadie los usa al escribir natural y delatan la IA. Se reemplazan por punto, coma o "y". (Las horas tipo 11:07 y los links no cuentan.)
+7. **El cierre vende a VIETUR/Newton desde afuera.** Termina hablando de nosotros con seguridad: qué hacemos, que ya lo aplicamos, que hay resultados ("En Newton estamos trabajando día a día para lograr eso", "Hoy ya lo aplicamos y los resultados se ven"). Nunca humildad que resta ("todavía estamos aprendiendo", "cuando tengamos resultados los voy a mostrar").
+8. **Sin ejemplos concretos inventados** que parezcan casos reales (la "agencia de Rosario"). Si hace falta un ejemplo, que sea un dato real con fuente.
+9. Lo que sí funcionó: noticia concreta con fuente + su lectura en primera persona (borrador de Booking: la noticia y la opinión estaban bien).
 
 ## Pendiente de completar con Agustín
 - 3 posts suyos anteriores que le gusten (para calibrar).
