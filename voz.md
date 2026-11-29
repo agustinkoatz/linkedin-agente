@@ -13,7 +13,7 @@ Base: la skill `agustin-koatz-voz` (siempre se carga antes de redactar). Acá va
 
 ## Prohibido
 - "Les quiero compartir", "agradecido por la oportunidad", "nueva aventura", "según la IA", "los leo".
-- Signos de apertura (¿ ¡). Preguntas solo con signo de cierre: "Vos qué hacés?".
+- Signos de apertura (¿ ¡). Si en el cuerpo hay una pregunta, va solo con signo de cierre. Nunca pregunta de cierre.
 - Raya larga, emojis, flechas, muros de hashtags, "Qué opinan?" como cierre de compromiso.
 - Postura que él no dio. Datos que no dio.
 - Tono de folleto de VIETUR: el perfil es de Agustín. La empresa aparece como contexto, no como publicidad.
@@ -21,8 +21,16 @@ Base: la skill `agustin-koatz-voz` (siempre se carga antes de redactar). Acá va
 ## Cuando opina sobre actualidad
 - Abre con el dato concreto de la nota (y la fuente nombrada: "PhocusWire publicó…").
 - La segunda línea ya es su lectura. Después, por qué lo ve así desde el lugar de un mayorista B2B en Argentina.
-- Cierra con una consecuencia práctica o una pregunta que solo ese post puede hacer.
+- Cierra con una consecuencia práctica o su postura. Nunca con una pregunta.
 - Link a la fuente: en el texto si suma, o se aclara en el borrador para que él decida.
+
+## Criterio de Agustín (29/11/2026, sobre los primeros 3 borradores). Manda sobre todo lo anterior.
+1. **Nunca cerrar con una pregunta al lector.** Ni específica ni genérica ("Vos ya recibís...?", "Si mañana tuvieras que..., sabrías...?", "cuánto tardás...?"). Suena a LinkedIn y a IA. El cierre es una afirmación: su postura, una consecuencia o algo que viene ("más adelante cuento...").
+2. **No repetir un dato para dar énfasis.** Nada de "Booking dice que es menos del 1%. / Menos del 1%." Cada dato se dice una vez.
+3. **Sin frases puente de narrador.** Fuera "Lo leí y pensé en...", "Versión corta:", "La respuesta corta:", "Dicho de otro modo", "En criollo", "Te cuento", "Traducido:". Se dice la idea directamente.
+4. **No contar cómo trabaja Agustín ni qué herramientas usa.** Prohibido: minutas de reuniones, Meet, el briefing de noticias, Infobae como fuente de su día, resúmenes de Newton, sus mails, la bitácora, ORQ, nombres de agentes, flujos internos. De IA en VIETUR se habla a nivel general: que la estamos implementando, qué aprendimos en abstracto, generando expectativa e intriga, sin revelar el cómo.
+5. **Desarrollo con sustancia, no explicación de folleto.** Un buen gancho no alcanza: el cuerpo tiene que traer una idea propia o un ángulo que no sea obvio, no definiciones escolares ("en VIETUR no le vendemos al pasajero").
+6. Lo que sí funcionó: noticia concreta con fuente + su lectura en primera persona (borrador de Booking: la noticia y la opinión estaban bien).
 
 ## Pendiente de completar con Agustín
 - 3 posts suyos anteriores que le gusten (para calibrar).

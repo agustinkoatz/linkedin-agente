@@ -6,9 +6,9 @@ Horarios en hora de Argentina (UTC-3). Minutos corridos de la hora en punto, com
 | Día | Hora | Qué | Tarea programada |
 |---|---|---|---|
 | Lunes | 9:47 | Plan de la semana: ideas de PhocusWire, Ladevi, Infobae y la bitácora → 3 borradores (ma, mi, ju) al chat para OK | `LinkedIn · Plan semanal (lunes)` · trig_01XVQsJnq14kftkk6sK4cZt7 |
-| Martes, miércoles, jueves | 8:23 | Publica el post aprobado del día. Si no está aprobado, no publica y lo recuerda una vez | `LinkedIn · Publicación (ma-mi-ju)` · trig_01G3GLMAf3yK2N6BtiK5QzxN |
+| Martes, miércoles, jueves | 11:07 | Publica el post aprobado del día. Si no está aprobado, no publica y lo recuerda una vez | `LinkedIn · Publicación (ma-mi-ju)` · trig_01G3GLMAf3yK2N6BtiK5QzxN |
 
-3 posts por semana. Los fines de semana no se publica.
+3 posts por semana, a media mañana (Sprout Social, Metricool: martes a jueves de 11 a 16 es la mejor franja B2B; 8:23 era temprano según Agustín). Se revisa con las estadísticas propias después de 6 a 8 posts. Los fines de semana no se publica.
 
 ## Semana actual
 Ver archivos en `cola/` con su `estado`.

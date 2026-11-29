@@ -1,5 +1,5 @@
 # LinkedIn · Publicación (ma-mi-ju)
-Martes, miércoles y jueves 8:23 (Buenos Aires) · dispara en la sesión session_01Pa7M7gahkkRwgHP3dNYjqz · ID: trig_01G3GLMAf3yK2N6BtiK5QzxN
+Martes, miércoles y jueves 11:07 (Buenos Aires) · dispara en la sesión session_01Pa7M7gahkkRwgHP3dNYjqz · ID: trig_01G3GLMAf3yK2N6BtiK5QzxN
 
 ## Prompt
 Tarea programada "LinkedIn · Publicación (ma-mi-ju)". Sos el Agente de LinkedIn personal de Agustín.

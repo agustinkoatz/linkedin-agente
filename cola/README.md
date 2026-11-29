@@ -10,7 +10,7 @@ Estados: `borrador` → `aprobado` (solo con OK de Agustín en el chat) → `pub
 ---
 estado: borrador
 fecha: 2026-12-01
-hora: 08:23
+hora: 11:07
 pilar: 1 Actualidad con opinión
 gancho: 1 Noticia + postura
 fuente: https://...

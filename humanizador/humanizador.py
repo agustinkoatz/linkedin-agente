@@ -36,7 +36,7 @@ PALABRA = re.compile(rf"[{LETRAS}]+")
 ORACION = re.compile(r"[^.!?\n]+[.!?]*")
 NUMEROS = re.compile(r"\b\d[\d.,]*\s?(%|USD|US\$|km|pax|mil|millones)?|\$\s?\d|\bUSD\s?\d")
 PROPIOS = re.compile(r"(?<![.!?]\s)(?<!^)\b[A-ZÁÉÍÓÚ][a-záéíóúñ]{2,}\b|\b[A-Z]{2,}\b", re.MULTILINE)
-PRIMERA = re.compile(r"\b(yo|me|mi|mis|m[ií]o|nosotros|nos|nuestro|nuestra|nuestros|nuestras|conmigo"
+PRIMERA = re.compile(r"\b(yo|me|m[ií]|mis|m[ií]o|nosotros|nos|nuestro|nuestra|nuestros|nuestras|conmigo"
                      r"|creo|veo|pienso|tengo|hago|digo|estoy|soy|fui|aprend[ií]|uso|trabajo|arm[eé]|vend[ií]"
                      r"|[a-záéíóúñ]{2,}(amos|emos|imos))\b", re.I)
 VOSEO = re.compile(r"\b(vos|ten[eé]s|pod[eé]s|sab[eé]s|quer[eé]s|ten[ée]s|mir[aá]|fijate|pens[aá]|dec[ií]s|hac[eé]s|ven[ií]s|cre[eé]s|necesit[aá]s|ac[aá]|che|laburo|capaz)\b", re.I)
@@ -163,6 +163,15 @@ def puntuar(texto, lex):
             if k:
                 tells += k
                 nombres.append(e["id"])
+        parrafos = [x.strip() for x in re.split(r"\n\s*\n", texto.strip()) if x.strip()]
+        if parrafos and parrafos[-1].rstrip().endswith("?"):
+            tells += 2
+            nombres.append("cierre-con-pregunta")
+        for a, b in zip(parrafos, parrafos[1:]):
+            pb = PALABRA.findall(b.lower())
+            if 0 < len(pb) <= 6 and all(w in a.lower() for w in pb if len(w) > 3):
+                tells += 1
+                nombres.append("repeticion-enfatica")
         vinetas = [len(b.split()) for b in re.findall(r"(?m)^\s*[-*]\s+(.+)$", texto)]
         s = (escala(prim, 5.0, 0.5) * 0.45 + escala(vos, 1.0, 0.0) * 0.20 + acotar(100 - tells * 25) * 0.35)
         if len(vinetas) >= 3 and statistics.pstdev(vinetas) < 1.6:
