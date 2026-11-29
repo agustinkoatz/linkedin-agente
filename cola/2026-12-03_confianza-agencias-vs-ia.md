@@ -1,5 +1,5 @@
 ---
-estado: borrador
+estado: aprobado
 fecha: 2026-12-03
 hora: 11:07
 pilar: 1 Actualidad con opinión
@@ -14,7 +14,7 @@ Los viajeros confían el doble en una agencia de viajes que en la inteligencia a
 
 El dato es de Phocuswright y se presentó en el Travel Trends Summit 2026. Entre el 33% y el 42% de los viajeros de Reino Unido, Francia y Alemania confía mucho o plenamente en su agencia para planificar un viaje. En la IA confía entre el 17% y el 20%.
 
-Ladevi lo publicó esta semana junto con otro número. El 43% de los viajeros de Estados Unidos ya reservaría a través de una plataforma de IA.
+En la misma presentación apareció otro número. El 43% de los viajeros de Estados Unidos ya reservaría a través de una plataforma de IA.
 
 No me sorprende. El viajero va a usar la IA para buscar, comparar y resolver lo simple, pero cuando el viaje es caro, largo o tiene algo que puede salir mal, sigue queriendo a alguien del otro lado que le conteste y se haga cargo.
 

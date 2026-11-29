@@ -1,5 +1,5 @@
 ---
-estado: borrador
+estado: aprobado
 fecha: 2026-12-02
 hora: 11:07
 pilar: 4 IA aplicada (general)
@@ -14,7 +14,7 @@ Este año empezamos a sumar agentes de IA en VIETUR.
 
 Pensé que lo difícil iba a ser la parte técnica. Fue al revés. La tecnología está bastante resuelta, y lo que lleva tiempo es decidir qué le das a cada agente, qué puede resolver solo y en qué momento tiene que frenar y consultar.
 
-Cuando eso queda bien definido, el trabajo cambia de forma.
+Cuando eso queda bien definido, el trabajo cambia.
 
 Tareas que hacíamos a mano todas las semanas hoy se revisan en minutos. Y aparecen preguntas nuevas sobre cómo organizamos al equipo, que hace un año ni nos hacíamos.
 

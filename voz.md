@@ -19,7 +19,7 @@ Base: la skill `agustin-koatz-voz` (siempre se carga antes de redactar). Acá va
 - Tono de folleto de VIETUR: el perfil es de Agustín. La empresa aparece como contexto, no como publicidad.
 
 ## Cuando opina sobre actualidad
-- Abre con el dato concreto de la nota (y la fuente nombrada: "PhocusWire publicó…").
+- Abre con el dato concreto de la nota, atribuido a quien lo produjo (Booking, United, Phocuswright). Nunca se nombra al medio que lo publicó (PhocusWire, Ladevi, Infobae).
 - La segunda línea ya es su lectura. Después, por qué lo ve así desde el lugar de un mayorista B2B en Argentina.
 - Cierra con una consecuencia práctica o su postura. Nunca con una pregunta.
 - Link a la fuente: en el texto si suma, o se aclara en el borrador para que él decida.
@@ -33,7 +33,9 @@ Base: la skill `agustin-koatz-voz` (siempre se carga antes de redactar). Acá va
 6. **Sin dos puntos ni punto y coma.** Nadie los usa al escribir natural y delatan la IA. Se reemplazan por punto, coma o "y". (Las horas tipo 11:07 y los links no cuentan.)
 7. **El cierre vende a VIETUR/Newton desde afuera.** Termina hablando de nosotros con seguridad: qué hacemos, que ya lo aplicamos, que hay resultados ("En Newton estamos trabajando día a día para lograr eso", "Hoy ya lo aplicamos y los resultados se ven"). Nunca humildad que resta ("todavía estamos aprendiendo", "cuando tengamos resultados los voy a mostrar").
 8. **Sin ejemplos concretos inventados** que parezcan casos reales (la "agencia de Rosario"). Si hace falta un ejemplo, que sea un dato real con fuente.
-9. Lo que sí funcionó: noticia concreta con fuente + su lectura en primera persona (borrador de Booking: la noticia y la opinión estaban bien).
+9. **No nombrar el medio de donde salió la noticia** (PhocusWire, Ladevi, Infobae). El dato se atribuye a la empresa o al estudio que lo produjo. El link queda solo en las notas del borrador.
+10. **Sin frases de postura sueltas que anuncian la opinión** ("Para mí el freno no es la tecnología."). La postura se nota en el desarrollo y en el cierre.
+11. Lo que sí funcionó: noticia concreta con fuente + su lectura en primera persona (borrador de Booking: la noticia y la opinión estaban bien).
 
 ## Pendiente de completar con Agustín
 - 3 posts suyos anteriores que le gusten (para calibrar).

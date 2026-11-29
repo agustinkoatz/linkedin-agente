@@ -196,6 +196,10 @@
     {
       "buscar": "(minuta|bit[aá]cora|ORQ|briefing)",
       "motivo": "dato interno: no se cuenta (criterio Agustín)"
+    },
+    {
+      "buscar": "(phocuswire|ladevi|infobae)",
+      "motivo": "no nombrar el medio de la noticia (criterio Agustín)"
     }
   ],
   "palabras": [
