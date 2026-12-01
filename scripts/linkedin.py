@@ -162,7 +162,10 @@ def cmd_publicar(ruta, confirmar):
             ultimo = (st, txt)
             continue
         if st in (200, 201):
-            urn = h.get("x-restli-id") or h.get("X-RestLi-Id") or ""
+            hl = {k.lower(): v for k, v in h.items()}
+            urn = hl.get("x-restli-id") or hl.get("x-linkedin-id") or ""
+            if not urn and txt.strip().startswith("{"):
+                urn = json.loads(txt).get("id", "")
             url = f"https://www.linkedin.com/feed/update/{urn}/" if urn else ""
             ahora = dt.datetime.now(AR).isoformat(timespec="minutes")
             actualizar_meta(ruta, original, {"estado": "publicado", "publicado_en": ahora, "urn": urn, "url": url})

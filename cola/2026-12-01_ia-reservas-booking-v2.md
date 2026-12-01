@@ -1,11 +1,14 @@
 ---
-estado: aprobado
+estado: publicado
 fecha: 2026-12-01
 hora: 11:07
 pilar: 1 Actualidad con opinión
 gancho: 1 Noticia + postura
 fuente: https://www.phocuswire.com/news/technology/big-prospects-few-bookings-travel-execs-weigh-in-personal-ai-assistants
 humanizador: 73.0 PASA
+publicado_en: 2026-12-01T11:09-03:00
+urn: 
+url: (no capturada; ver Actividad del perfil)
 ---
 v3: cierre con Newton en palabras de Agustín, sin dos puntos ni punto y coma.
 
