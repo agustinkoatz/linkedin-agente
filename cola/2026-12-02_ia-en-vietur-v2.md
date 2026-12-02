@@ -1,11 +1,14 @@
 ---
-estado: aprobado
+estado: publicado
 fecha: 2026-12-02
 hora: 11:07
 pilar: 4 IA aplicada (general)
 gancho: propio
 fuente: ninguna (tema general)
 humanizador: 51.4 REVISAR (concreción baja a propósito)
+publicado_en: 2026-12-02T11:09-03:00
+urn: urn:li:share:7533895002985242624
+url: https://www.linkedin.com/feed/update/urn:li:share:7533895002985242624/
 ---
 v3: sin punto y coma ni dos puntos; cierre vendedor (ya lo aplicamos, hay resultados, recién empieza).
 
