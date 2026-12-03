@@ -1,11 +1,14 @@
 ---
-estado: aprobado
+estado: publicado
 fecha: 2026-12-03
 hora: 11:07
 pilar: 1 Actualidad con opinión
 gancho: 1 Noticia + postura
 fuente: https://argentina.ladevi.info/traveltech/quien-sera-el-dueno-del-cliente-las-seis-tendencias-que-marcaran-el-negocio-turistico-2027-n109736
 humanizador: 77.0 PASA
+publicado_en: 2026-12-03T11:09-03:00
+urn: urn:li:share:7534257492176834560
+url: https://www.linkedin.com/feed/update/urn:li:share:7534257492176834560/
 ---
 Tema nuevo (el del mayorista se descartó). Datos de Phocuswright citados por Ladevi el 27/11/2026. Postura a confirmar: la IA resuelve lo simple, la agencia lo que importa; el rol del mayorista es respaldar a la agencia.
 
