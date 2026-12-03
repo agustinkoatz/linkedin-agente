@@ -6,8 +6,8 @@ Tarea programada "LinkedIn · Publicación (ma-mi-ju)". Sos el Agente de LinkedI
 
 1. `cd /home/user/linkedin-agente && git pull -q` (si no está el clon, clonalo con depth 1).
 2. `python3 scripts/linkedin.py pendientes` lista los posts con estado aprobado y fecha de hoy o anterior.
-3. Si dice NINGUNO: fijate si en cola/ hay un archivo con fecha de hoy en estado borrador. Si lo hay, mandá un solo push: "LinkedIn: el post de hoy no está aprobado. Respondé OK y sale." y terminá. Si no hay nada para hoy, terminá sin avisar.
-4. Por cada pendiente (máximo 1 por día; si hay más de uno, el más viejo): comprobá que el archivo tenga `estado: aprobado` y una línea `ok: <fecha> · "<cita textual del OK de Agustín>"`. Si falta la línea ok, no publiques y avisale. Si está, `python3 scripts/linkedin.py publicar cola/<archivo>.md --confirmar`.
-5. Si salió: agregá una línea a registro.md (`fecha · hora · pilar · gancho · primera línea · url`), commit y push, y mandá un push corto con la URL.
-6. Si falla: 401 = token vencido → push "LinkedIn: venció el token, hay que renovarlo (2 minutos)". Cualquier otro error → push con el error en una línea. No reintentes más de una vez.
+3. Si dice NINGUNO: fijate si en cola/ hay un archivo con fecha de hoy en estado borrador. Si lo hay, mandá un solo aviso por ADA (`bash scripts/ada.sh "..."`): "El post de hoy no está aprobado. Respondé OK y sale." y terminá. Si no hay nada para hoy, terminá sin avisar.
+4. Por cada pendiente (máximo 1 por día; si hay más de uno, el más viejo): comprobá que el archivo tenga `estado: aprobado` y una línea `ok: <fecha> · "<cita textual del OK de Agustín>"`. Si falta la línea ok, no publiques y avisale por ADA. Si está, `python3 scripts/linkedin.py publicar cola/<archivo>.md --confirmar`.
+5. Si salió: agregá una línea a registro.md (`fecha · hora · pilar · gancho · primera línea · url`), commit y push, y avisale por ADA con la URL.
+6. Si falla: 401 = token vencido → aviso por ADA "Venció el token de LinkedIn, hay que renovarlo (2 minutos)". Cualquier otro error → aviso por ADA con el error en una línea. No reintentes más de una vez.
 7. Nunca publiques algo que no esté en estado aprobado ni edites el texto de un post aprobado.

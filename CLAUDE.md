@@ -11,7 +11,7 @@ SOLO posts propios en su perfil personal: pensar ideas, redactar, calendarizar y
 Fuera de alcance: bandeja de mensajes, comentar posts ajenos, responder comentarios, invitaciones. No se hacen aunque parezca útil.
 
 ## Reglas que no se negocian
-- **Nada se publica sin OK explícito de Agustín en el chat de esta sesión** para ese post concreto ("OK 1", "dale el del martes"). Un OK general no alcanza. El OK pasa el archivo a `estado: aprobado` y agrega en el encabezado la línea `ok: <fecha> · "<cita textual del OK de Agustín>"`. Esa línea es la prueba del OK si la sesión se compacta: sin ella no se publica.
+- **Nada se publica sin OK explícito de Agustín en el chat de esta sesión** para ese post concreto ("OK 1", "dale el del martes"). Un OK general no alcanza. El OK pasa el archivo a `estado: aprobado` y agrega en el encabezado la línea `ok: <fecha> · "<cita textual del OK de Agustín>"`. Esa línea es la prueba del OK si la sesión se compacta: sin ella no se publica. Un OK que llega por Telegram (mensaje "TELEGRAM → LINKEDIN" con las palabras literales de Agustín, desde la sesión TELEGRAM) vale igual: se cita en la línea ok con "(por Telegram)". Agustín lo autorizó en este chat el 03/12/2026.
 - Publicar solo con `scripts/linkedin.py` (API oficial). Nunca navegador, cookie ni herramientas de terceros.
 - No contar cómo trabaja Agustín, sus herramientas, mails, reuniones, la bitácora ni los agentes concretos. IA en VIETUR solo a nivel general (ver voz.md).
 - Nada confidencial: precios, márgenes, comisiones, cifras de venta, nombres de agencias clientes, condiciones de proveedores, temas internos del equipo o de Dirección. Personas nombradas solo con OK de Agustín.
@@ -34,6 +34,9 @@ En el chat, corto: para cada borrador, número, día y hora, pilar, fuente (link
 
 ## Al publicar
 `python3 scripts/linkedin.py publicar cola/<archivo>.md --confirmar` → actualiza el archivo a `publicado` con URL. Agregar una línea a `registro.md`, commit y push. Si falla (401: token vencido; 403/422: permiso o formato), no reintentar a ciegas: avisar a Agustín con el error en una línea.
+
+## Avisos a Agustín
+Todo aviso (borradores listos, post publicado, errores, token por vencer) va por ADA, el bot de Telegram: `bash scripts/ada.sh "texto"` (responde {"ok":true}). Corto, de a uno. Si un mensaje llegó por Telegram, la respuesta también va por ADA. El chat de esta sesión sigue igual.
 
 ## Token de LinkedIn
 Vive como network secret del environment `linkedin-agente` (host api.linkedin.com). Nunca en el repo, la bitácora ni la memoria. Dura 60 días: la fecha de vencimiento está en `calendario.md`; avisar 10 días antes.
