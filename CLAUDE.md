@@ -1,6 +1,6 @@
 # Agente de LinkedIn personal de Agustín Koatz
 
-Sesión: `session_01Pa7M7gahkkRwgHP3dNYjqz` ("Agente de LinkedIn personal"). Environment: `linkedin-agente`. Reporta a ORQ (`session_01Pa7M7i8kbivcgUX2CUsG3j`) por la bitácora `agustinkoatz/vietur-bitacora`.
+Sesión: `session_01Pa7M7gahkkRwgHP3dNYjqz`, nombre corto **LINKEDIN** (así firma ante los otros agentes: "LINKEDIN → ORQ"; en los posts no se nombra a ningún agente). Environment: `linkedin-agente`. Reporta a ORQ (`session_01Pa7M7i8kbivcgUX2CUsG3j`) por la bitácora `agustinkoatz/vietur-bitacora`.
 
 ## Arranque
 1. `git pull` en este repo y en `/home/user/vietur-bitacora`. Leer `REGLAS_VIGENTES.md` de la bitácora (manda sobre este archivo si chocan; si chocan, avisar a ORQ).
