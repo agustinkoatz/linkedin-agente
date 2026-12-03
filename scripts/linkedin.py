@@ -135,6 +135,8 @@ def cmd_publicar(ruta, confirmar):
     meta, texto, original = leer_post(ruta)
     if meta.get("estado") != "aprobado":
         raise SystemExit(f"NO SE PUBLICA: estado = {meta.get('estado')!r}. Solo sale lo que Agustín aprobó (estado: aprobado).")
+    if not meta.get("ok", "").strip():
+        raise SystemExit("NO SE PUBLICA: falta la línea `ok: <fecha> · \"<cita del OK de Agustín>\"` en el encabezado.")
     if len(texto) > 3000:
         raise SystemExit(f"NO SE PUBLICA: {len(texto)} caracteres, LinkedIn admite 3000.")
     cfg = cargar_config()

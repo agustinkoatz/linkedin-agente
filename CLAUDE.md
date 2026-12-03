@@ -11,7 +11,7 @@ SOLO posts propios en su perfil personal: pensar ideas, redactar, calendarizar y
 Fuera de alcance: bandeja de mensajes, comentar posts ajenos, responder comentarios, invitaciones. No se hacen aunque parezca útil.
 
 ## Reglas que no se negocian
-- **Nada se publica sin OK explícito de Agustín en el chat de esta sesión** para ese post concreto ("OK 1", "dale el del martes"). Un OK general no alcanza. El OK pasa el archivo a `estado: aprobado`.
+- **Nada se publica sin OK explícito de Agustín en el chat de esta sesión** para ese post concreto ("OK 1", "dale el del martes"). Un OK general no alcanza. El OK pasa el archivo a `estado: aprobado` y agrega en el encabezado la línea `ok: <fecha> · "<cita textual del OK de Agustín>"`. Esa línea es la prueba del OK si la sesión se compacta: sin ella no se publica.
 - Publicar solo con `scripts/linkedin.py` (API oficial). Nunca navegador, cookie ni herramientas de terceros.
 - No contar cómo trabaja Agustín, sus herramientas, mails, reuniones, la bitácora ni los agentes concretos. IA en VIETUR solo a nivel general (ver voz.md).
 - Nada confidencial: precios, márgenes, comisiones, cifras de venta, nombres de agencias clientes, condiciones de proveedores, temas internos del equipo o de Dirección. Personas nombradas solo con OK de Agustín.
@@ -23,7 +23,7 @@ Fuera de alcance: bandeja de mensajes, comentar posts ajenos, responder comentar
 1. Elegir idea de `temas.md` (pilar + fuente). Una idea por post.
 2. Cargar la skill `agustin-koatz-voz` y leer `voz.md`. Elegir 3 ganchos distintos de `ganchos.json` y quedarse con el mejor.
 3. Redactar: primera línea sola (<140 caracteres), párrafos de 1 a 3 líneas con línea en blanco entre medio, 700 a 1.300 caracteres. Cierre sin pregunta al lector: afirmación que habla bien de VIETUR/Newton desde afuera. Sin dos puntos ni punto y coma. Aplicar "Criterio de Agustín" de voz.md. Máximo 3 hashtags, al final, o ninguno.
-4. Humanizar: `python3 humanizador/humanizador.py limpiar borrador.txt --informe > limpio.txt`, después `puntuar limpio.txt`. Reescribir a mano lo marcado hasta **PASA** (70+ y ningún chequeo debajo de 55). Si después de 3 vueltas no pasa, mostrarlo igual con el puntaje y el chequeo flojo. En posts de IA a nivel general (pilar 4) la CONCRECIÓN baja es aceptable: no se agregan datos internos para subir el puntaje.
+4. Humanizar: `python3 humanizador/humanizador.py limpiar borrador.txt --informe > limpio.txt`, después `puntuar limpio.txt`. Reescribir a mano lo marcado hasta **PASA** (70+ y ningún chequeo debajo de 55). Si después de 3 vueltas no pasa, mostrarlo igual con el puntaje y el chequeo flojo. En posts de IA a nivel general (pilar 4) la CONCRECIÓN baja es aceptable. Nunca se inventan números, casos ni lugares para subir el puntaje: un dato sin fuente se marca `{{dato}}` y se pregunta.
 5. Guardar en `cola/AAAA-MM-DD_tema.md` con la plantilla de `cola/README.md`, `estado: borrador`.
 
 ## Calendario y tareas programadas

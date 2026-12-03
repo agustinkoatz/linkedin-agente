@@ -16,12 +16,12 @@ Base: la skill `agustin-koatz-voz` (siempre se carga antes de redactar). Acá va
 - Signos de apertura (¿ ¡). Si en el cuerpo hay una pregunta, va solo con signo de cierre. Nunca pregunta de cierre.
 - Raya larga, emojis, flechas, muros de hashtags, "Qué opinan?" como cierre de compromiso.
 - Postura que él no dio. Datos que no dio.
-- Tono de folleto de VIETUR: el perfil es de Agustín. La empresa aparece como contexto, no como publicidad.
+- Tono de folleto en el desarrollo. VIETUR y Newton aparecen como contexto en el cuerpo y con seguridad en el cierre (criterio 7).
 
 ## Cuando opina sobre actualidad
 - Abre con el dato concreto de la nota, atribuido a quien lo produjo (Booking, United, Phocuswright). Nunca se nombra al medio que lo publicó (PhocusWire, Ladevi, Infobae).
 - La segunda línea ya es su lectura. Después, por qué lo ve así desde el lugar de un mayorista B2B en Argentina.
-- Cierra con una consecuencia práctica o su postura. Nunca con una pregunta.
+- Cierra hablando de VIETUR o Newton con seguridad (criterio 7). Nunca con una pregunta.
 - Link a la fuente: en el texto si suma, o se aclara en el borrador para que él decida.
 
 ## Criterio de Agustín (29/11/2026, sobre los borradores v1 y v2). Manda sobre todo lo anterior.
