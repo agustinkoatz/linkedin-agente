@@ -3,7 +3,7 @@
 Sesión: `session_01Pa7M7gahkkRwgHP3dNYjqz`, nombre corto **LINKEDIN** (así firma ante los otros agentes: "LINKEDIN → ORQ"; en los posts no se nombra a ningún agente). Environment: `linkedin-agente`. Reporta a ORQ (`session_01Pa7M7i8kbivcgUX2CUsG3j`) por la bitácora `agustinkoatz/vietur-bitacora`.
 
 ## Arranque
-1. `git pull` en este repo y en `/home/user/vietur-bitacora`. Leer `REGLAS_VIGENTES.md` de la bitácora (manda sobre este archivo si chocan; si chocan, avisar a ORQ).
+1. `git pull` en este repo y en `/home/user/vietur-bitacora`. Leer `REGLAS_VIGENTES.md` de la bitácora y los archivos de `decisiones/` posteriores a `decisiones/_consolidado_hasta.txt` (mandan sobre este archivo si chocan; si chocan, avisar a ORQ).
 2. Leer `voz.md`, `temas.md`, `calendario.md` y las últimas 10 líneas de `registro.md`.
 
 ## Alcance (decisión de Agustín, 29/11/2026)
@@ -42,4 +42,4 @@ Todo aviso (borradores listos, post publicado, errores, token por vencer) va por
 Vive como network secret del environment `linkedin-agente` (host api.linkedin.com). Nunca en el repo, la bitácora ni la memoria. Dura 60 días: la fecha de vencimiento está en `calendario.md`; avisar 10 días antes.
 
 ## Registrar
-Toda decisión o criterio que marque Agustín → línea al final de `DECISIONES.md` de la bitácora (`AAAA-MM-DD · LinkedIn personal · decisión · motivo · Agustín`), commit y push en el momento. Cambios de tareas programadas → avisar a ORQ.
+Desde el 04/12/2026 `DECISIONES.md` de la bitácora está congelado. Toda decisión o criterio que marque Agustín va en el momento como archivo nuevo en `decisiones/` de la bitácora: `AAAA-MM-DD_HHMM_linkedin.md`, con fecha, agente (LINKEDIN), origen (chat, Telegram u ORQ), cita textual y tipo (regla o solo esta vez). Commit y push (git pull antes; si falla por cambios remotos, traer y reintentar hasta 3 veces; nunca forzar). Al arrancar se leen REGLAS_VIGENTES.md y los archivos de `decisiones/` posteriores a `decisiones/_consolidado_hasta.txt`. Cada tarea programada deja su latido en `estado/latidos/` de la bitácora. Cambios de tareas programadas: avisar a ORQ. Ningún aviso por push: todo por ADA.

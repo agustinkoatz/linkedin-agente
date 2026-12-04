@@ -11,3 +11,5 @@ Tarea programada "LinkedIn · Publicación (ma-mi-ju)". Sos el Agente de LinkedI
 5. Si salió: agregá una línea a registro.md (`fecha · hora · pilar · gancho · primera línea · url`), commit y push, y avisale por ADA con la URL.
 6. Si falla: 401 = token vencido → aviso por ADA "Venció el token de LinkedIn, hay que renovarlo (2 minutos)". Cualquier otro error → aviso por ADA con el error en una línea. No reintentes más de una vez.
 7. Nunca publiques algo que no esté en estado aprobado ni edites el texto de un post aprobado.
+
+ÚLTIMO PASO · LATIDO (siempre, también si no hubo novedades o algo falló). Agregá al final de estado/latidos/linkedin-publicacion.md una línea "AAAA-MM-DD HH:MM · ok" o "AAAA-MM-DD HH:MM · error: <motivo>" (hora Argentina). Commit y push con el protocolo de escritura: git pull antes; si la subida falla por cambios remotos, volvé a traer y reintentá hasta 3 veces; nunca forzar ni reescribir la historia.
