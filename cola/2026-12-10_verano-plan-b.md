@@ -1,11 +1,12 @@
 ---
-estado: borrador
+estado: aprobado
 fecha: 2026-12-10
 hora: 11:07
 pilar: 1 Actualidad con opinión
 gancho: 5 El número
 fuente: https://argentina.ladevi.info/actualidad/verano-2027-la-pelea-el-turista-y-la-rentabilidad-n110096
 humanizador: 55.5 REVISAR (concreción 35, ritmo 58)
+ok: 2026-12-07 09:54 · "OK 3" (por Telegram)
 ---
 Dato de Despegar (búsquedas +32% interanual al cierre de noviembre, mide interés y no reservas). Postura a confirmar: este verano lo gana la agencia con plan B.
 

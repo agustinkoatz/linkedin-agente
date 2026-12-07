@@ -1,11 +1,12 @@
 ---
-estado: borrador
+estado: aprobado
 fecha: 2026-12-09
 hora: 11:07
 pilar: 6 Industria y viajes
 gancho: 1 Noticia + postura
 fuente: https://argentina.ladevi.info/actualidad/china-extiende-2028-la-exencion-visados-ciudadanos-argentinos-n109989
 humanizador: 62.9 REVISAR (ritmo 39)
+ok: 2026-12-07 09:54 · "OK 2" (por Telegram)
 ---
 Posturas a confirmar: que China va a ser de los destinos que más crezcan y que la visa frenaba consultas por Asia. Si en Newton hay circuitos por China, se puede nombrar en el cierre.
 
