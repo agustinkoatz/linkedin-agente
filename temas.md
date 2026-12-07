@@ -19,6 +19,8 @@ Objetivo: que conozcan a Agustín. Ningún post vende.
 - **Lo que Agustín cuente en el chat** y hechos públicos de VIETUR (premios, ferias, lanzamientos anunciados). La bitácora es solo contexto, nunca contenido.
 
 ## Ideas sueltas (se agregan acá; se tachan al usarse)
-- Booking: los asistentes de IA traen menos del 1% de sus reservas; United bloquea agentes de IA de terceros (PhocusWire, nov 2026). Ángulo: el cuello de botella es el inventario ordenado, no la IA.
 - Phocuswright: solo 9% de las empresas de turismo se siente preparada para la IA (2026). Ángulo: qué significa "estar preparado" para un mayorista.
 - Implementar IA en un mayorista: qué cambia en la forma de pensar el trabajo, a nivel general, dejando intriga para más adelante.
+- Operadores de excursiones ven caer sus ventas por OTA (Viator -35% en un caso de Málaga) mientras su venta total sube 20%, porque la IA manda al viajero directo. ChatGPT, Gemini y Google recomiendan reservar directo con el proveedor 71% de las veces (Propellic, oct-nov 2026). Ángulo: qué lugar le queda al intermediario que no aporta valor.
+- IATA y sus tres prioridades para generar valor con la digitalización (dic 2026).
+- Cada idea usada se borra de esta lista al publicarse (ya queda en registro.md).
