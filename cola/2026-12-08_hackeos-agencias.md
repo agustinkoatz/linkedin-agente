@@ -1,5 +1,5 @@
 ---
-estado: aprobado
+estado: publicado
 fecha: 2026-12-08
 hora: 11:07
 pilar: 2 Turismo B2B por dentro
@@ -7,6 +7,9 @@ gancho: 1 Noticia + postura
 fuente: https://argentina.ladevi.info/traveltech/hackeos-agencias-viajes-como-golpean-las-minoristas-y-comprometen-el-negocio-las-mayoristas-n110079
 humanizador: 44.1 MARCADO (ritmo 43, concreción 17; sin datos propios no se suben)
 ok: 2026-12-07 · "OK 1, solo esta vez" (chat)
+publicado_en: 2026-12-08T11:08-03:00
+urn: urn:li:share:7536069192626634752
+url: https://www.linkedin.com/feed/update/urn:li:share:7536069192626634752/
 ---
 Postura a confirmar: la seguridad es parte del servicio del mayorista. Cita pública de Adrián Pastine (Faevyt). No afirma medidas de seguridad concretas de VIETUR. v2 07/12: sin el párrafo de cierre "En VIETUR cuidamos esa relación…", a pedido de Agustín por Telegram (09:54).
 
