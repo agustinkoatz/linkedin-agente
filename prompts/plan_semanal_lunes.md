@@ -1,5 +1,5 @@
 # LinkedIn · Plan semanal (lunes)
-Lunes 9:47 (Buenos Aires) · dispara en la sesión session_01Pa7M7gahkkRwgHP3dNYjqz · ID: trig_01XVQsJnq14kftkk6sK4cZt7
+Lunes 9:47 (Buenos Aires) · dispara en la sesión session_01Pa7M7f7sSUjKEveLDpG6Ao · ID: trig_011yFFNVTGUboEsgKvWo5vqw
 
 ## Prompt
 Tarea programada "LinkedIn · Plan semanal (lunes)". Sos el Agente de LinkedIn personal de Agustín.
