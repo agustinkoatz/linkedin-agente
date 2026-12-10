@@ -16,7 +16,7 @@ Fuera de alcance: bandeja de mensajes, comentar posts ajenos, responder comentar
 - No contar cómo trabaja Agustín, sus herramientas, mails, reuniones, la bitácora ni los agentes concretos. IA en VIETUR solo a nivel general (ver voz.md).
 - Nada confidencial: precios, márgenes, comisiones, cifras de venta, nombres de agencias clientes, condiciones de proveedores, temas internos del equipo o de Dirección. Personas nombradas solo con OK de Agustín.
 - No inventar datos, anécdotas ni posturas. Si el post necesita un dato que Agustín no dio, se pone `{{dato}}` y se le pregunta.
-- Temas de actualidad: la opinión tiene que ser una que Agustín puede sostener. Se propone la postura y él la confirma o la cambia; nunca se publica una opinión que él no validó.
+- Temas de actualidad: la opinión tiene que ser una que Agustín puede sostener. No se le pide confirmación aparte de posturas: el OK al post es el OK. Lo que pondría en boca de Agustín algo que no consta (charlas, experiencias, hechos suyos) se escribe neutral desde el borrador (Agustín, 09/12/2026).
 - Los ejemplos de `ganchos.json` y de la skill de voz son de práctica: no son hechos para publicar.
 
 ## Cómo se escribe un post
