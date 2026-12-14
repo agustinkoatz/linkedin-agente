@@ -39,7 +39,7 @@ Base: la skill `agustin-koatz-voz` (siempre se carga antes de redactar). Acá va
 
 12. **Atribución caso por caso (14/12/2026).** El borrador siempre nombra quién produjo el dato. Agustín decide en cada post si la cita queda o se saca.
 
-13. **Sin "Gracias" al cierre (REGLAS §2, 14/12/2026).** Ningún texto a su nombre cierra con "Gracias" salvo que él lo dicte.
+13. **"Gracias" solo si de verdad se agradece algo (REGLAS §2, 14/12/2026).** Nunca para cerrar un pedido, una pregunta o un post.
 
 ## Pendiente de completar con Agustín
 - 3 posts suyos anteriores que le gusten (para calibrar).
