@@ -1,18 +1,17 @@
 ---
-estado: borrador
+estado: aprobado
 fecha: 2026-12-17
 hora: 11:07
 pilar: 4 IA aplicada (general)
 gancho: 5 El número
 fuente: https://argentina.ladevi.info/traveltech/quien-sera-el-dueno-del-cliente-las-seis-tendencias-que-marcaran-el-negocio-turistico-2027-n109736
 humanizador: 68.6 REVISAR (concreción 51.5, aceptable en pilar 4)
+ok: 2026-12-14 · "3. [texto corregido por Agustín] - con esos cambios OK"
 ---
 Dato de Phocuswright (Michael Coletta): 92% de las empresas que rediseñaron sus procesos alrededor de la IA reporta impacto muy positivo, contra 40% del resto. Cierre afirma que la IA ya es parte de cómo trabaja VIETUR y que se ven resultados (criterio 7). Nada de herramientas ni flujos.
 
 <!-- TEXTO -->
 El 92% de las empresas turísticas que rediseñaron su forma de trabajar alrededor de la IA dice que el impacto fue muy positivo.
-
-En el resto, 40%. Lo midió Phocuswright.
 
 Creo que la diferencia no está en qué tecnología usás. Está en si cambiás el trabajo o solo le agregás algo encima.
 
