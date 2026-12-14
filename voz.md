@@ -37,6 +37,8 @@ Base: la skill `agustin-koatz-voz` (siempre se carga antes de redactar). Acá va
 10. **Sin frases de postura sueltas que anuncian la opinión** ("Para mí el freno no es la tecnología."). La postura se nota en el desarrollo y en el cierre.
 11. Lo que sí funcionó: noticia concreta con fuente + su lectura en primera persona (borrador de Booking: la noticia y la opinión estaban bien).
 
+12. **Atribución caso por caso (14/12/2026).** El borrador siempre nombra quién produjo el dato. Agustín decide en cada post si la cita queda o se saca.
+
 ## Pendiente de completar con Agustín
 - 3 posts suyos anteriores que le gusten (para calibrar).
 - Si quiere hablar en algún momento de lo familiar de VIETUR (por defecto: no).
