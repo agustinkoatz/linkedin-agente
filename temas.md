@@ -23,4 +23,8 @@ Objetivo: que conozcan a Agustín. Ningún post vende.
 - Implementar IA en un mayorista: qué cambia en la forma de pensar el trabajo, a nivel general, dejando intriga para más adelante.
 - Operadores de excursiones ven caer sus ventas por OTA (Viator -35% en un caso de Málaga) mientras su venta total sube 20%, porque la IA manda al viajero directo. ChatGPT, Gemini y Google recomiendan reservar directo con el proveedor 71% de las veces (Propellic, oct-nov 2026). Ángulo: qué lugar le queda al intermediario que no aporta valor.
 - IATA y sus tres prioridades para generar valor con la digitalización (dic 2026).
+- Civitatis deja que los agentes de IA busquen en su catálogo, pero la reserva y el pago siguen en su sitio (dic 2026). Ángulo: abrir el catálogo sin perder la relación con el cliente.
+- TUI: su CEO ve en la IA el cambio más disruptivo, sobre todo en distribución (dic 2026).
+- Phocuswright: 73% de los asesores de viajes ya usa IA generativa, contra 59% un año antes; solo ~2% de los viajeros reservó dentro de una plataforma de IA (nov 2026). Ángulo: la IA entra primero por el profesional.
+- Pasaporte argentino: 104 destinos sin visa, puesto 31 del mundo (Passport Reports, dic 2026). Esperar: el 9/12 ya salió China sin visa.
 - Cada idea usada se borra de esta lista al publicarse (ya queda en registro.md).
