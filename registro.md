@@ -8,3 +8,4 @@
 2026-12-09 · 11:08 · 6 Industria y viajes · 1 Noticia + postura · China extendió hasta el 31 de diciembre de 2028 la exención de visa para los argentinos. · https://www.linkedin.com/feed/update/urn:li:share:7536431510229254144/
 2026-12-10 · 11:07 · 1 Actualidad con opinión · 5 El número · Las búsquedas de viajes para diciembre y enero crecen 32% contra el año pasado, según Despegar. · https://www.linkedin.com/feed/update/urn:li:share:7536793795376414720/
 2026-12-15 · 11:10 · 1 Actualidad con opinión · 1 Noticia + postura · Río de Janeiro aprobó una tasa turística de hasta 20 reales por noche de hotel, que empezaría a regir en 2027. · https://www.linkedin.com/feed/update/urn:li:share:7538606398931140608/
+2026-12-16 · 11:10 · 3 Producto: Newton · 1 Noticia + postura · El 43% de los viajeros de Estados Unidos reservaría su viaje con IA. Solo el 20% de las empresas turísticas se prepara para eso. · https://www.linkedin.com/feed/update/urn:li:share:7538968791700029441/
