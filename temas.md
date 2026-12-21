@@ -27,4 +27,7 @@ Objetivo: que conozcan a Agustín. Ningún post vende.
 - TUI: su CEO ve en la IA el cambio más disruptivo, sobre todo en distribución (dic 2026).
 - Phocuswright: 73% de los asesores de viajes ya usa IA generativa, contra 59% un año antes; solo ~2% de los viajeros reservó dentro de una plataforma de IA (nov 2026). Ángulo: la IA entra primero por el profesional.
 - Pasaporte argentino: 104 destinos sin visa, puesto 31 del mundo (Passport Reports, dic 2026). Esperar: el 9/12 ya salió China sin visa.
+- Data Appeal (sobre datos de IATA): la demanda aérea internacional hacia Argentina para dic-mar crece 14%, el triple que Brasil; los argentinos duplicaron sus estadías en Chile desde 2024 (dic 2026). Ojo: el 10/12 ya salió el verano de Despegar.
+- IATA: las ganancias de las aerolíneas caerían casi 70% en dos años (dic 2026). Ángulo: qué significa para la tarifa aérea que acompaña a un circuito.
+- IA agéntica y la disputa por el margen: la IA que reserva y cobra se vuelve un intermediario nuevo; Lola (Kayak) se apoya en acuerdos directos con proveedores (dic 2026).
 - Cada idea usada se borra de esta lista al publicarse (ya queda en registro.md).
