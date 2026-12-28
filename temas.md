@@ -30,4 +30,7 @@ Objetivo: que conozcan a Agustín. Ningún post vende.
 - Data Appeal (sobre datos de IATA): la demanda aérea internacional hacia Argentina para dic-mar crece 14%, el triple que Brasil; los argentinos duplicaron sus estadías en Chile desde 2024 (dic 2026). Ojo: el 10/12 ya salió el verano de Despegar.
 - IATA: las ganancias de las aerolíneas caerían casi 70% en dos años (dic 2026). Ángulo: qué significa para la tarifa aérea que acompaña a un circuito.
 - IA agéntica y la disputa por el margen: la IA que reserva y cobra se vuelve un intermediario nuevo; Lola (Kayak) se apoya en acuerdos directos con proveedores (dic 2026).
+- Travel Weekly: 73% usa IA generativa pero 70% se preocupa por la precisión; solo 28% de los adultos de EE.UU. confía en que la IA decida sin errores (dic 2026). Ángulo: adopción no es confianza, y eso revaloriza a la agencia.
+- Fitur Talent (20/01/2027, Madrid): liderazgo, atracción de talento e IA en turismo. Ángulo para pilar 5 si Agustín tiene algo que decir sobre armar equipo.
+- IHG compra Plum Guide y entra en el alquiler vacacional de lujo (dic 2026).
 - Cada idea usada se borra de esta lista al publicarse (ya queda en registro.md).
