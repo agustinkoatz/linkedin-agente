@@ -1,11 +1,12 @@
 ---
-estado: borrador
+estado: aprobado
 fecha: 2026-12-30
 hora: 11:07
 pilar: 4 IA aplicada (general)
 gancho: 9 Diálogo en frío
 fuente: https://argentina.ladevi.info/traveltech/las-tormentas-estados-unidos-desnudan-el-talon-aquiles-la-ia-el-turismo-n111001
 humanizador: 78.1 PASA
+ok: 2026-12-28 · "2. ok"
 ---
 Cita de Mike Putman (Custom Travel Solutions) tomada de la nota. Cierre en la línea del post del 17/12: IA en el trabajo diario y el criterio en el equipo. Nada de herramientas ni flujos.
 
