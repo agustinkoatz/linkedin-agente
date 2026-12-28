@@ -7,7 +7,7 @@ gancho: 5 El número
 fuente: https://argentina.ladevi.info/actualidad/turismo-emisivo-15-millones-viajes-menos-chile-se-desploma-29-y-uruguay-acecha-brasil-n111005
 humanizador: 77.8 PASA
 ---
-Datos del INDEC (ene-nov 2026). La comparación entre una escapada en auto a Santiago y un viaje largo por Europa es ilustrativa, no un dato. Cierre sin afirmar resultados de VIETUR.
+Datos del INDEC (ene-nov 2026). La comparación entre una escapada en auto a Punta del Este y un viaje largo por Europa es ilustrativa, no un dato. Cierre sin afirmar resultados de VIETUR.
 
 <!-- TEXTO -->
 Los argentinos hicieron 1,5 millones de viajes menos al exterior entre enero y noviembre, según el INDEC.
@@ -20,7 +20,7 @@ Y la caída tiene nombre propio, Chile.
 
 Si se lo saca de la cuenta, el retroceso de noviembre pasa del 8% a apenas 2,3%. Mientras tanto Uruguay ya le quitó a Chile el segundo puesto entre los destinos más elegidos.
 
-Con un titular no se planifica nada. Yo prefiero abrir el número y ver qué destino, qué tipo de viaje, por qué vía y qué pasajero hay detrás de cada punto que sube o baja, porque no es lo mismo una escapada en auto a Santiago que un viaje de tres semanas por Europa.
+Con un titular no se planifica nada. Yo prefiero abrir el número y ver qué destino, qué tipo de viaje, por qué vía y qué pasajero hay detrás de cada punto que sube o baja, porque no es lo mismo una escapada en auto a Punta del Este que un viaje de tres semanas por Europa.
 
 Para nosotros, como mayoristas, esa diferencia entre el titular y el dato completo es la que define dónde ponemos el foco del año que viene.
 <!-- FIN -->
