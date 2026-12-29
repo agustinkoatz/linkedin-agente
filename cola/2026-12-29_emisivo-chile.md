@@ -1,5 +1,5 @@
 ---
-estado: aprobado
+estado: publicado
 fecha: 2026-12-29
 hora: 11:07
 pilar: 1 Actualidad con opinión
@@ -7,6 +7,9 @@ gancho: 5 El número
 fuente: https://argentina.ladevi.info/actualidad/turismo-emisivo-15-millones-viajes-menos-chile-se-desploma-29-y-uruguay-acecha-brasil-n111005
 humanizador: 77.8 PASA
 ok: 2026-12-28 · "1. ok punta del este y ok todo"
+publicado_en: 2026-12-29T11:11-03:00
+urn: urn:li:share:7543680073044852736
+url: https://www.linkedin.com/feed/update/urn:li:share:7543680073044852736/
 ---
 Datos del INDEC (ene-nov 2026). La comparación entre una escapada en auto a Punta del Este y un viaje largo por Europa es ilustrativa, no un dato. Cierre sin afirmar resultados de VIETUR.
 
