@@ -15,3 +15,4 @@
 2026-12-24 · 11:11 · 5 Gestión comercial a los 24 · 1 Noticia + postura · Los primeros datos de la nueva encuesta de turismo internacional del INDEC llegarían recién en el primer bimestre de 2027. · https://www.linkedin.com/feed/update/urn:li:share:7541868105581428736/
 2026-12-29 · 11:11 · 1 Actualidad con opinión · 5 El número · Los argentinos hicieron 1,5 millones de viajes menos al exterior entre enero y noviembre, según el INDEC. · https://www.linkedin.com/feed/update/urn:li:share:7543680073044852736/
 2026-12-30 · 11:11 · 4 IA aplicada (general) · 9 Diálogo en frío · "Reservar siempre fue la parte fácil." Lo dijo Mike Putman, fundador de Custom Travel Solutions... · https://www.linkedin.com/feed/update/urn:li:share:7544042443072118784/
+2026-12-31 · 11:11 · 3 Producto: Newton · 13 Comparación · XML en tiempo real o carga manual. En un buscador de circuitos las dos tienen su lugar. · https://www.linkedin.com/feed/update/urn:li:share:7544404900294598656/

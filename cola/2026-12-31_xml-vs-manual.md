@@ -1,5 +1,5 @@
 ---
-estado: aprobado
+estado: publicado
 fecha: 2026-12-31
 hora: 11:07
 pilar: 3 Producto: Newton
@@ -7,6 +7,9 @@ gancho: 13 Comparación
 fuente: propia (Newton: XML en tiempo real y carga manual)
 humanizador: 80.2 PASA
 ok: 2026-12-28 · "3:ok"
+publicado_en: 2026-12-31T11:11-03:00
+urn: urn:li:share:7544404900294598656
+url: https://www.linkedin.com/feed/update/urn:li:share:7544404900294598656/
 ---
 31/12 es víspera de Año Nuevo: Agustín decide si sale o se corre. Sin fuente externa. El circuito de 15 días por Italia, Francia y España es un ejemplo genérico, no un caso. Afirmaciones a revisar: que muchos operadores trabajan con tarifarios y PDF, y que el XML trae salidas y disponibilidad.
 
